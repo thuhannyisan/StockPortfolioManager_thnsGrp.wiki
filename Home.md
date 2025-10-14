@@ -1,0 +1,1 @@
+The project statement for Stock Portfolio Manager Group for Global Academy Object Oriented Programming Project
